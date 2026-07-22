@@ -1,0 +1,123 @@
+*{
+margin: 0px ;
+padding: 0px ;
+box-sizing: border-box;
+}
+
+.bg-image {
+background: url(/pattern-background-desktop.svg);
+background-size: cover;
+height: 60vh;
+padding: 20px ;
+}
+#card{
+width: 350px ;
+height: 600px;
+background-color:white ;
+margin: 0%;
+border-radius: 20px ;
+box-shadow: 1px 5px 15px 2px rgb(0,0,0,0.1) ;
+
+}
+
+h1{
+margin-top: 5px ;
+font-size: 25px ;
+display: flex ;
+justify-content: center;
+align-items: center;
+border-radius: 20px 20px 0px 0px ;
+}
+
+.dope img{
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+h4{
+ padding-right: 30px;
+}
+
+
+#text-p{
+margin: 10px;
+text-align: center;
+font-size: 16px;
+
+}
+.plan img{
+    border-radius: 20px ;
+}
+a{
+    font-weight: 600;
+}
+
+.plan{
+display: flex;
+justify-content: space-between;
+gap: 5px;
+align-items: center;
+height: 70px;
+width: 300px;
+padding: 25px;
+margin: 20px auto;
+border-radius: 10px;
+border-style: ridge;
+}
+
+.payment-btn{
+padding: 20px ;
+border-radius: 10px ;
+border-style: none;
+cursor: pointer;
+background-color: blue;
+color: white;
+width: 300px;
+margin: 30px;
+}
+
+
+#payment-btn:hover {
+
+}
+
+.cancle-btn{
+padding: 10px;
+background: transparent;
+border-style: none;
+cursor:pointer ;
+transition: color 0.2s ease-in-out;
+color: var(--desaturated-blue);
+
+}
+#cancle-btn:hover{color:var(--dark-)
+    
+}
+#payment-btn,#cancle-btn{
+    display: flex ;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px ;
+    width: 300px ;
+    margin: 50px auto;
+    font-weight: 800px ;
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
